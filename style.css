@@ -26,12 +26,11 @@
 
 .text-center {
   text-align: center;
-  gap:37px ;
+  /* gap:37px ; */
 }
 
 
 .light-text {
-   font-size: 24px;
    color:#8987A1 ;
 }
 
@@ -90,26 +89,31 @@
 .action-section {
     display: flex;
     align-items: center;
-    justify-content:center ;
+   justify-content: center;
+   background-color: #FAF7F3;
+   /* border: 2px solid black; */
 }
 
 .action-er-inner-box{
     display: flex;
-    padding: 116px 145px;
-    gap: 20px;
+    justify-content: space-between;
+   margin: 140px 15px;
+    /* padding: 116px 145px; */
+    gap:30px;
+    /* border: 2px solid black; */
 }
 
 .action-column-1{
     display: flex;
     flex-direction: column;
     gap: 23px;
-    padding: 63px 0px;
+    padding: 63px 80px;
 }
 
 
 
 .action-image{
-    width: 403px;
+    width: 370px;
     height: 328px;
    border-radius: 48px;
 }
@@ -120,4 +124,80 @@
   font-size: 42px;        
 }
 
+
+.action-btn{
+    width: 180px;
+}
+
+
+.brand-line{
+    display: block;
+}
+
 /* Action is end here */
+
+
+/* productive user start here */
+
+.productive-user {
+    padding:50px 80px ;
+}
+
+
+
+
+.productive-user-title {
+    font-weight: bold;
+    font-size: 38px;
+    color: #252432;
+}
+
+
+.head-count-section {
+    display: flex;
+    justify-content: center;
+    padding:50px 80px ;
+    gap: 158px;
+}
+
+.count-title {
+    font-weight: bold;
+    font-size: 80px;
+    color: #4E47FF;
+}
+
+.count-description {
+    font-size: 20px;
+}
+
+/* productive user end here */
+
+
+/* user say start here */
+
+.single-review {
+    display: flex;
+    justify-content:space-evenly;
+    width: auto;
+    height: 240px;
+    margin-top: 50px;
+    gap: 10px;
+
+}
+
+.niche-line{
+    display: block;
+}
+
+.reviewer{
+    display: flex;
+    padding: 10px;
+}
+
+.reviewer-info {
+    padding-left: 10px;
+}
+
+.stars{
+    padding-bottom: 24px;
+}
