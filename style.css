@@ -1,0 +1,123 @@
+
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 34px;
+  font-style: normal;
+    
+}
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Shared Component */
+.btn-primary {
+     color:white ;
+     width: 132px;
+     height: 48px;
+     background-color:#4E47FF ;
+     gap: 16px;
+     border: none;
+     border-radius: 10px;
+}
+
+.text-center {
+  text-align: center;
+  gap:37px ;
+}
+
+
+.light-text {
+   font-size: 24px;
+   color:#8987A1 ;
+}
+
+
+
+
+/* Navbar Section start here*/
+
+
+
+
+
+.header-main {
+    height: 700px;
+    background-image:url(./Assets//Hero-bg.png) ;
+}
+
+
+.second-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 0px 150px;
+    padding: 50px 0px; 
+}
+
+.main-logo {
+  font-size: 34px;
+  font-weight: bold;
+  color: #4E47FF;
+}
+
+/* Navbar Section end here */
+
+
+
+/* Hero Section style start here */
+.section-banner-title {
+    font-weight: bold;
+    font-size: 65px;
+    color:#252432 ;
+}
+
+.hero-banner {
+    margin: 152px 267px;
+    gap: 10px;
+}
+
+
+/* hero section end here */
+
+
+/* Action is start here */
+
+.action-section {
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+}
+
+.action-er-inner-box{
+    display: flex;
+    padding: 116px 145px;
+    gap: 20px;
+}
+
+.action-column-1{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    padding: 63px 0px;
+}
+
+
+
+.action-image{
+    width: 403px;
+    height: 328px;
+   border-radius: 48px;
+}
+
+
+.action-title {
+  font-weight: bold;      
+  font-size: 42px;        
+}
+
+/* Action is end here */
